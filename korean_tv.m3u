@@ -1,5 +1,5 @@
 #EXTM3U
-# 自动生成时间: 2026-12-22 23:53:47
+# 自动生成时间: 2026-12-23 23:51:25
 
 #EXTINF:-1 tvg-id="KBS1.kr",KBS1
 https://1tv.gscdn.kbs.co.kr/1tv_3.m3u8
@@ -11,10 +11,10 @@ https://2tv.gscdn.kbs.co.kr/2tv_1.m3u8
 https://news24.gscdn.kbs.co.kr/news24-02/news24-02_hd.m3u8
 
 #EXTINF:-1 tvg-id="MBN.kr",MBN（高画质）
-https://hls-live.mbn.co.kr/mbn-on-air/1000k/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cCo6Ly9obHMtbGl2ZS5tYm4uY28ua3IvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODA2OTQ1Nn0sIklwQWRkcmVzcyI6eyJBV1M6U291cmNlSXAiOiIwLjAuMC4wLzAifX19XX0_&Signature=LmKsrPJ5YOdE-rNWXjloldJiws3tNwwZRKm0sWtUEf1sC3wUmlL9lkWuH6CzIg3rWrkTnbgolCOF1pPmclb973wBvpbMJMVCGTyU4eK5R2FCZftYt-koCeyZiQtY2zeF~CtSUpC8COitKVA00StrZa5PHD3B54Qo7RKCHaL7HWw_&Key-Pair-Id=pub_hls-live.mbn.co.kr
+https://hls-live.mbn.co.kr/mbn-on-air/1000k/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cCo6Ly9obHMtbGl2ZS5tYm4uY28ua3IvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODE1NTcwMn0sIklwQWRkcmVzcyI6eyJBV1M6U291cmNlSXAiOiIwLjAuMC4wLzAifX19XX0_&Signature=CMllK9PG17wb-FLaB-EFMZfef~k3RXSob2UfOa2HOyLRMwTEUyTkjAKc3wUGQC9IJZvpGkXQjx4N4NpQMEw9IA2ey01RGUDjEVdmQpsxw6vlSER6j0IUI-3WgfnVDJqvvChs9F-~2V-mNo0YXssdsEkzGq7BfrljPrkd-dWQ~Uk_&Key-Pair-Id=pub_hls-live.mbn.co.kr
 
 #EXTINF:-1 tvg-id="MBN.kr",MBN（标清）
-https://hls-live.mbn.co.kr/mbn-on-air/600k/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cCo6Ly9obHMtbGl2ZS5tYm4uY28ua3IvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODA2OTQ1Nn0sIklwQWRkcmVzcyI6eyJBV1M6U291cmNlSXAiOiIwLjAuMC4wLzAifX19XX0_&Signature=LmKsrPJ5YOdE-rNWXjloldJiws3tNwwZRKm0sWtUEf1sC3wUmlL9lkWuH6CzIg3rWrkTnbgolCOF1pPmclb973wBvpbMJMVCGTyU4eK5R2FCZftYt-koCeyZiQtY2zeF~CtSUpC8COitKVA00StrZa5PHD3B54Qo7RKCHaL7HWw_&Key-Pair-Id=pub_hls-live.mbn.co.kr
+https://hls-live.mbn.co.kr/mbn-on-air/600k/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cCo6Ly9obHMtbGl2ZS5tYm4uY28ua3IvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODE1NTcwM30sIklwQWRkcmVzcyI6eyJBV1M6U291cmNlSXAiOiIwLjAuMC4wLzAifX19XX0_&Signature=mruBpjf4uOiQ6tEthj3ovd5rUvKSomEDOHZ6gJgiKV8R89Z3dBhtKEy0RZRNsXgSAA5IiLwe2DvIfMjjDFxsXLNBBfa5Ix7sfEiZtxEpXT8ige~zA5Tuybo5F9-1RN9M~yAkUxvGUL9si5E1g1CrjgdbCGnX699i9lFl0JbGYsI_&Key-Pair-Id=pub_hls-live.mbn.co.kr
 
 #EXTINF:-1 tvg-id="TVChosun.kr",TV Chosun (720p)
 #EXTVLCOPT:http-referrer=http://broadcast.tvchosun.com/onair/on.cstv
